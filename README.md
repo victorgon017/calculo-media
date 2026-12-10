@@ -31,3 +31,7 @@ O programa pedirá:
 6. A quarta nota.
 
 Digite cada valor e pressione Enter para avançar. Após a execução do programa confira o resultado e se o estudante foi aprovado ou reprovado.
+
+## 🎓 Contexto acadêmico
+
+Projeto acadêmico desenvolvido como parte de atividades de formação em Desenvolvimento de Sistemas, com o objetivo de aplicar conhecimentos de programação, operações matemáticas e entrada e processamento de dados.
